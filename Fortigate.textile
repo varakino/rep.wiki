@@ -1,0 +1,10 @@
+**link-monitor**
+
+`config system link-monitor
+    edit "wan1-ping-server"
+        set srcintf "port2"
+        set server "10.10.10.10"
+        set update-cascade-interface enable   
+        set update-static-route enable              
+    next`
+
